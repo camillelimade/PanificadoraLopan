@@ -36,8 +36,8 @@ nome-sobrenome/
 ## Requisitos de CSS
 O foco deste trabalho é o JavaScript. No css só vou utilizar o básico, e não vou me atentar tanto a responsividade
 - [x] Um único arquivo `css/estilo.css` ligado às 3 páginas com `<link>`.
-- [ ] Uso de seletores de tipo (ex.: `body`, `h1`), de classe e de id.
-- [ ] Cores, fontes e fundos definidos por você, com texto fácil de ler.
+- [x] Uso de seletores de tipo (ex.: `body`, `h1`), de classe e de id.
+- [x] Cores, fontes e fundos definidos por você, com texto fácil de ler.
 - [ ] Uso de `margin`, `padding` e `border` para deixar os cards e o formulário organizados.
 
 
